@@ -10,43 +10,62 @@
     <link rel="stylesheet" href="styles/style.css">
   </head>
   <body>
-    <header>
-      <nav></nav>
-      <а></а>
-      <address></address>
+    <header class="header">
+      <nav class="header__menu">
+        <ul>
+          <li class="header__links-list-item header__links-list-item_no-bullit"><a href="#">главная</a></li>
+          <li class="header__links-list-item"><a href="#">посмотреть лоты</a></li>
+          <li class="header__links-list-item"><a href="#">об аукционе</a></li>
+        </ul>
+      </nav>
+      <a class="logo-link"><img src="images/logo-black.svg" alt="Логотип аукциона"></a>
+      <address class="header-address"> 
+        <a href="tel:+99995555555">+9 999 555 5555</a>
+        <a href="mailto:info@sobaka.ge">info@sobaka.ge</a>
+        <p>наб.Принсенграхт, 263-265, Амстердам</p>
+      </address>
     </header>
     <main>
       <section class="cover">
-        <h1></h1>
+        <h1>Аукцион "Оно тебе надо"</h1>
           <div class="description">
-            <p></p>
-            <button></button>
+            <p>Вещи, в которые никто не верил.</p>
+            <button>Смотреть лоты</button>
           </div>
       </section>
       <section class="lots">
-        <h2></h2>
+        <h2>ЛОТЫ</h2>
         <ul>
-          <li>
+          <li class="lot-1">
             <a href="#">
               <article>
+                <h3 class="h3-lots">Фильм режиссёра, который бросил киношколу</h2>
+                <p class="p-lots">Не просто бросил, а ушёл с первой лекции. Какой была бы ваша ставка, если бы вы не знали, что режиссёр — Пол Томас Андерсон?</p>
               </article>
             </a>
           </li>
-          <li>
+          <li class="lot-2">
             <a href="#">
               <article>
+                <h3 class="h3-lots">Книга, где описан один скучный день из жизни рекламного агента</h2>
+                <p class="p-lots">Объёмом почти в тысячу страниц. Иногда без знаков препинания и с переходами на древнеанглийский. В ней одновременно рассказывается о 16 июня 1904 года и об истории литературы, начиная с античных времён. И это всё накладывается на эпическую поэму Гомера. Сколько бы вы поставили на «Улисса» Джеймса Джойса?</p>
               </article>
             </a>
           </li>
-          <li>
+          <li class="lot-3">
             <a href="#">
               <article>
+                <h3 class="h3-lots">Картина, которую повторит даже 5-летний сын маминой подруги</h2>
+                <p class="p-lots">Ну действительно, там линия, тут кружочек, а здесь и вовсе что-то похожее на инфузорию-туфельку. Никаких полей, лесов, котиков... Сколько бы вы на такое поставили, если бы не знали, что это — одна из революционных работ Кандинского?</p>
               </article>
             </a>
           </li>
         </ul>
+        <div>
+          <a href="#">посмотреть больше</a>
+        </div>
       </section>
-      <section class="auction">
+      <section class="about">
         <div></div>
         <div>
           <h2></h2>
@@ -58,7 +77,7 @@
       </section>
     </main>
     <footer class="footer">
-      <address></address>
+      <address>Амстердам</address>
       <nav>
         <ul>
           <li><a href="#">главная</a></li>
@@ -66,7 +85,7 @@
           <li><a href="#">об аукционе</a></li>
         </ul>
       </nav>
-        <divclass="socials">
+        <div class="socials">
           <a href="#">VK</a>
           <a href="#">Telegram</a>
           <a href="#">YouTube</a>
