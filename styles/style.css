@@ -67,7 +67,7 @@ header {
   width: 100%; 
   height: 100%; 
   z-index: 1;
-  background-color: rgba(0, 0, 0, 0.1);
+  background-color: rgba(0, 0, 0, 0.4);
 }
 
 h1 {
@@ -143,7 +143,7 @@ h1 {
 .description-button {
   align-items: baseline;
   width: 256px;
-  ont-family: Raleway;
+  font-family: Raleway;
   font-weight: 400;
   font-style: Regular;
   font-size: 22px;
@@ -166,58 +166,117 @@ h1 {
 .lots {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: 1fr 596px 1fr;
+  grid-template-rows: 74px 596px 1fr;
+  margin: 180px 24px 60px;
   width: 1052px;
   height: 723px;
-  top: 1230px;
-  left: 24px;
+}
+
+.lots li a, .lots li article { 
+  height: 100%; 
+}
+
+.lots li a {
+  text-decoration: none;
+  color: inherit; 
+}
+
+.lots li article{
+  position: relative;
+}
+
+.lots-h2 {
+  grid-column-start: 1;
+  grid-column-end: -1;
+  grid-row-start: 1;
+  grid-row-end: span 1;
+  font-family: Raleway;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  padding-left: 40px;
+  padding-top: 3.5px;
+}
+
+.lots-ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  grid-column-start: 1;
+  grid-column-end: span 3;
+  grid-row-start: 2;
+  grid-row-end: span 1;
+  list-style: none;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .lot-1 {
   background-image: url(../images/card-lot-01.jpg);
   width: 334px;
   height: 596px;
-  top: 74px;
-  }
+  background-size: cover;
+  background-position: center;
+}
 
 .lot-2 {
   background-image: url(../images/card-lot-02.jpg);
   width: 334px;
   height: 596px;
-  top: 74px;
   left: 359px;
+  background-size: cover;
+  background-position: center;
   }
 
 .lot-3 {
   background-image: url(../images/card-lot-03.jpg);
   width: 334px;
   height: 596px;
-  top: 74px;
   left: 718px;
+  background-size: cover;
+  background-position: center;
 }
 .h3-lots {
   width: 254px;
   height: 110px;
-  top: 48px;
-  left: 40px;
-  opacity: 1;
+  padding-top: 48px;
+  padding-left: 40px;
+  box-sizing: border-box;
   font-family: Raleway;
   font-weight: 700;
-  font-style: Bold;
-  font-size: 22px;
+  font-size: 18px;
   line-height: 120%;
-  letter-spacing: 0%;
   text-transform: uppercase;
   text-decoration: underline;
   text-decoration-style: solid;
-  text-decoration-thickness: 0%;
-  background: #FFFFFF;
-}
+  text-decoration-thickness: 2px;
+  color: #FFFFFF;
+  }
 
 .p-lots {
   width: 254px;
-  left: 40px;
-  bottom: 40px;
+  padding-left: 40px;
+  padding-bottom: 40px;
+  font-family: Raleway;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 128%;
+  color: #FFFFFF;
+}
+
+.lots-more {
+  grid-column-start: 1;
+  grid-column-end: span 3;
+  grid-row-start: 3;
+  grid-row-end: span 1;
+  padding-left: 40px;
+  align-self: end;
 }
 
 .about {
